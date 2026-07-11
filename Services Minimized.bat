@@ -1,0 +1,1 @@
+start /min C:/Windows/scstop.bat
